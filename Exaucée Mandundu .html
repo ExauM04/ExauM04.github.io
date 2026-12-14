@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Exaucée Mandundu – Réseaux et sécurité</title>
+<meta name="claude:search" content="Portfolio personnel d’une diplômée en intelligence artificielle et cybersécurité à Kinshasa. On y trouve une présentation, des compétences et des projets (réseau d’entreprise, serveur Linux, cartographie). Design clair avec un schéma réseau en en-tête.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--surface:#ffffff;--ink:#12263a;--muted:#4d6275;--line:#cfdbe3;--accent:#0e7c86;--alert:#c47f00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a26;--surface:#15263a;--ink:#e6eef5;--muted:#9db1c3;--line:#2a4058;--accent:#4cc3cd;--alert:#f0b429}}
+:root[data-theme="dark"]{--bg:#0e1a26;--surface:#15263a;--ink:#e6eef5;--muted:#9db1c3;--line:#2a4058;--accent:#4cc3cd;--alert:#f0b429}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--alert);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:20px 0;font-weight:500}
+nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:36px 0 56px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.1rem);font-weight:700;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:46ch;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:500}
+.btn:focus-visible{outline:3px solid var(--alert);outline-offset:3px}
+.topo{width:100%;height:auto}
+.topo line{stroke:var(--line);stroke-width:2}
+.topo .core{stroke:var(--accent)}
+.topo circle{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.topo .main{fill:var(--accent);stroke:var(--accent)}
+.topo .warn{stroke:var(--alert)}
+.topo text{font:500 12px "IBM Plex Sans",sans-serif;fill:var(--muted)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+section h2{font-size:1.9rem;margin-bottom:18px}
+.lead{max-width:62ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.skills h3{font-size:1.1rem;margin-bottom:6px;color:var(--accent)}
+.skills p{margin:0;color:var(--muted)}
+.proj{padding:22px 0;border-bottom:1px solid var(--line);max-width:70ch}
+.proj:last-child{border:0}
+.proj h3{font-size:1.35rem;margin-bottom:6px}
+.proj p{margin:0 0 8px}
+.proj .tools{color:var(--muted);font-size:.95rem}
+footer{padding:30px 0 50px;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.topo{max-width:380px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Navigation">
+<a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+<div>
+<h1>Exaucée Mandundu</h1>
+<p>Titulaire d’une licence en intelligence artificielle et d’un diplôme bac+2 Simplon à Kadea en cybersécurité. Je conçois et je teste des réseaux d’entreprise sécurisés.</p>
+<a class="btn" href="#projets">Voir mes projets</a>
+</div>
+<svg class="topo" viewBox="0 0 360 300" role="img" aria-label="Schéma d’un réseau avec un pare-feu au centre, relié à trois serveurs et à Internet">
+<line x1="180" y1="150" x2="180" y2="40"/><line class="core" x1="180" y1="150" x2="60" y2="230"/>
+<line class="core" x1="180" y1="150" x2="300" y2="230"/><line x1="180" y1="150" x2="60" y2="90"/>
+<line class="warn" x1="180" y1="40" x2="300" y2="70" stroke-dasharray="6 6"/>
+<circle cx="180" cy="40" r="16"/><circle cx="60" cy="90" r="16"/><circle cx="60" cy="230" r="16"/>
+<circle cx="300" cy="230" r="16"/><circle cx="300" cy="70" r="12" class="warn"/>
+<circle class="main" cx="180" cy="150" r="26"/>
+<text x="180" y="196" text-anchor="middle">Pare-feu</text>
+<text x="180" y="16" text-anchor="middle">Internet</text>
+<text x="60" y="68" text-anchor="middle">NOC</text>
+<text x="60" y="262" text-anchor="middle">Serveurs</text>
+<text x="300" y="262" text-anchor="middle">SOC</text>
+<text x="300" y="46" text-anchor="middle">Menace bloquée</text>
+</svg>
+</header>
+
+<section id="apropos">
+<h2>À propos</h2>
+<p class="lead">Je travaille sur des projets concrets : installer des serveurs Linux, configurer des pare-feu et préparer l’infrastructure d’une entreprise avec une équipe de supervision réseau (NOC) et de sécurité (SOC).</p>
+</section>
+
+<section id="competences">
+<h2>Compétences</h2>
+<div class="skills">
+<div><h3>Réseaux</h3><p>Plan d’adressage, segmentation, pare-feu FortiGate.</p></div>
+<div><h3>Systèmes</h3><p>Ubuntu Server, virtualisation avec Proxmox et VirtualBox.</p></div>
+<div><h3>Sécurité</h3><p>Durcissement SSH, clés SSH, mises à jour automatiques.</p></div>
+<div><h3>Cartographie</h3><p>SIG avec ArcMap : cartes administratives de Kinshasa.</p></div>
+</div>
+</section>
+
+<section id="projets">
+<h2>Projets</h2>
+<article class="proj">
+<h3>Réseau sécurisé pour une société minière (KGM)</h3>
+<p>Conception d’une infrastructure réseau avec centre de supervision (NOC) et centre de sécurité (SOC), en 8 phases, avec un plan d’adressage 10.50.0.0/16.</p>
+<p class="tools">Outils : Proxmox, FortiGate</p>
+</article>
+<article class="proj">
+<h3>Serveur Ubuntu sécurisé (Cloud Computing)</h3>
+<p>Installation d’une machine virtuelle Ubuntu Server 24.04, accès SSH par clés, mises à jour automatiques et durcissement de la configuration SSH.</p>
+<p class="tools">Outils : VirtualBox, SSH</p>
+</article>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Écris-moi pour un stage ou une collaboration.</p>
+<p><a href="mailto:exaumandundu04@gmail.com">exaumandundu04@gmail.com</a><br>
+<a href="https://github.com/ExauM04">GitHub : ExauM04</a></p>
+</section>
+
+<footer>© 2026 Exaucée Mandundu. Kinshasa, RDC.</footer>
+</div>
+</body>
+</html>
